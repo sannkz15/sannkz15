@@ -10,9 +10,9 @@
 
 *Building things, one chapter at a time.*
 
-<img src="./assets/profile-caption.svg" alt="Web development · Clean interfaces · Building projects" width="480" />
+<img src="./assets/profile-caption.svg" alt="Web Development · Learning · Building Projects" width="480" />
 
-`夜空 · Night sky`
+`風 · Kaze`
 
 [About](#01--about) · [Tech Stack](#02--tech-stack) · [Stats](#03--github-stats) · [Projects](#04--projects) · [Activity](#05--activity)
 
@@ -46,11 +46,12 @@ PHP · JavaScript · CSS
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=sannkz15&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub statistics for sannkz15" />
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sannkz15&layout=compact&theme=tokyonight&hide_border=true" alt="Most used languages in public repositories" />
+<a href="https://github.com/sannkz15"><img height="180" src="https://github-stats-extended.vercel.app/api?username=sannkz15&show_icons=true&include_all_commits=true&bg_color=24233d&title_color=d8b4f8&text_color=e9dff2&icon_color=c4a7e7&border_color=514568&ring_color=dca9ca" alt="GitHub stats for sannkz15" /></a>
+<a href="https://github.com/sannkz15?tab=repositories"><img height="180" src="https://github-stats-extended.vercel.app/api/top-langs/?username=sannkz15&layout=compact&bg_color=24233d&title_color=d8b4f8&text_color=e9dff2&border_color=514568" alt="Most used languages in repositories owned by sannkz15" /></a>
 
 </div>
+
+*Stats include public activity available to GitHub. Language percentages cover my public, owned repositories and may be empty.*
 
 ### 04 / Projects
 
@@ -63,7 +64,7 @@ PHP · JavaScript · CSS
 
 <div align="center">
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=sannkz15&theme=tokyo-night&hide_border=true" alt="GitHub contribution activity graph for sannkz15" />
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=sannkz15&theme=tokyo-night&bg_color=24233d&color=e9dff2&line=c4a7e7&point=dca9ca&area_color=514568&hide_border=true" alt="GitHub contribution activity graph for sannkz15" />
 
 </div>
 
@@ -73,7 +74,7 @@ PHP · JavaScript · CSS
 
 <div align="center">
 
-[![GitHub](https://img.shields.io/badge/GitHub-sannkz15-25243A?style=flat-square&logo=github&logoColor=white)](https://github.com/sannkz15)
+[![GitHub](https://img.shields.io/badge/GitHub-sannkz15-514568?style=flat-square&logo=github&logoColor=white)](https://github.com/sannkz15)
 
 ✧ ───────── ✧
 
