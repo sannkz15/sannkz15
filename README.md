@@ -1,16 +1,66 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**sannkz15/sannkz15** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# ✦ sannkz15
 
-Here are some ideas to get you started:
+*Building things, one chapter at a time.*
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+`夜空 · Night sky`
+
+[About](#01--about) · [Tech Stack](#02--tech-stack) · [Stats](#03--github-stats) · [Projects](#04--projects) · [Activity](#05--activity)
+
+</div>
+
+---
+
+### 01 / About
+
+Hi, I'm **sannkz15**. Welcome to my little corner of GitHub.
+
+I'm exploring web development, clean interfaces, and ways to turn ideas into useful projects.
+
+| Profile at a glance | Details |
+| --- | --- |
+| Focus | Web development |
+| Interests | PHP, Next.js, JavaScript, and CSS |
+| Goal | Build and improve projects consistently |
+
+### 02 / Tech Stack
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=php,nextjs,js,css" alt="PHP, Next.js, JavaScript, CSS" />
+
+PHP · Next.js · JavaScript · CSS
+
+</div>
+
+### 03 / GitHub Stats
+
+<div align="center">
+
+<img src="https://github-readme-stats.vercel.app/api?username=sannkz15&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub statistics for sannkz15" />
+
+</div>
+
+### 04 / Projects
+
+| Project | Description |
+| --- | --- |
+| [sannkz15](https://github.com/sannkz15/sannkz15) | This GitHub profile |
+| [All repositories](https://github.com/sannkz15?tab=repositories) | Browse my public projects |
+
+### 05 / Activity
+
+- [GitHub activity](https://github.com/sannkz15?tab=overview) — explore recent contributions
+
+---
+
+<div align="center">
+
+[![GitHub](https://img.shields.io/badge/GitHub-sannkz15-25243A?style=flat-square&logo=github&logoColor=white)](https://github.com/sannkz15)
+
+✧ ───────── ✧
+
+*Keep learning. Keep creating.*
+
+</div>
