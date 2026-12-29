@@ -44,6 +44,7 @@ I'm exploring web development, clean interfaces, and ways to turn ideas into use
 PHP · CSS · JavaScript · Node.js · Python · Laravel
 
 </div>
+
 ### 03 / GitHub Stats
 
 <div align="center">
