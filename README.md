@@ -40,6 +40,8 @@ PHP · Next.js · JavaScript · CSS
 
 <img src="https://github-readme-stats.vercel.app/api?username=sannkz15&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub statistics for sannkz15" />
 
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sannkz15&layout=compact&theme=tokyonight&hide_border=true" alt="Most used languages in public repositories" />
+
 </div>
 
 ### 04 / Projects
@@ -51,7 +53,13 @@ PHP · Next.js · JavaScript · CSS
 
 ### 05 / Activity
 
-- [GitHub activity](https://github.com/sannkz15?tab=overview) — explore recent contributions
+<div align="center">
+
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=sannkz15&theme=tokyo-night&hide_border=true" alt="GitHub contribution activity graph for sannkz15" />
+
+</div>
+
+[View GitHub activity](https://github.com/sannkz15?tab=overview)
 
 ---
 
