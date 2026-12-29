@@ -1,8 +1,16 @@
 <div align="center">
 
+<img width="100%" src="./assets/night-sky.svg" alt="Moonlit anime cityscape beneath a starry night sky" />
+
+</div>
+
+<div align="center">
+
 # ✦ sannkz15
 
 *Building things, one chapter at a time.*
+
+<img src="./assets/profile-caption.svg" alt="Web development · Clean interfaces · Building projects" width="480" />
 
 `夜空 · Night sky`
 
@@ -21,16 +29,16 @@ I'm exploring web development, clean interfaces, and ways to turn ideas into use
 | Profile at a glance | Details |
 | --- | --- |
 | Focus | Web development |
-| Interests | PHP, Next.js, JavaScript, and CSS |
+| Interests | PHP, JavaScript, and CSS |
 | Goal | Build and improve projects consistently |
 
 ### 02 / Tech Stack
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=php,nextjs,js,css" alt="PHP, Next.js, JavaScript, CSS" />
+<img src="https://skillicons.dev/icons?i=php,js,css" alt="PHP, JavaScript, CSS" />
 
-PHP · Next.js · JavaScript · CSS
+PHP · JavaScript · CSS
 
 </div>
 

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="40" viewBox="0 0 480 40" role="img" aria-label="Web developer, creative learner, project builder">
+  <rect x="1" y="1" width="478" height="38" rx="19" fill="#24233d" stroke="#62577e"/>
+  <g fill="#dca9ca"><path d="M23 13l2 5 5 2-5 2-2 5-2-5-5-2 5-2z"/><path d="M457 13l2 5 5 2-5 2-2 5-2-5-5-2 5-2z"/></g>
+  <g fill="#f3ddef" font-family="ui-monospace,Consolas,monospace" font-size="15" text-anchor="middle">
+    <text x="240" y="25" opacity="1">Web development
+      <animate attributeName="opacity" values="1;1;0;0;0;0;1" keyTimes="0;.26;.33;.60;.67;.93;1" dur="12s" repeatCount="indefinite"/>
+    </text>
+    <text x="240" y="25" opacity="0">Clean interfaces
+      <animate attributeName="opacity" values="0;0;1;1;0;0;0" keyTimes="0;.26;.33;.59;.66;.93;1" dur="12s" repeatCount="indefinite"/>
+    </text>
+    <text x="240" y="25" opacity="0">Building projects
+      <animate attributeName="opacity" values="0;0;0;0;1;1;0" keyTimes="0;.26;.33;.60;.67;.93;1" dur="12s" repeatCount="indefinite"/>
+    </text>
+  </g>
+</svg>
