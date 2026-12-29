@@ -53,13 +53,24 @@ PHP · JavaScript · CSS
 
 ### 04 / Projects
 
-**✦ [sannkz15](https://github.com/sannkz15/sannkz15)**
+<!-- projects:start -->
 
-This GitHub profile and its theme assets.
+**✦ Recent public repositories**
 
-**⌗ [Explore all repositories](https://github.com/sannkz15?tab=repositories)**
+No additional public repositories found.
 
-Browse my public projects on GitHub.
+**⌗ Public pull requests**
+
+- [PAP-Kelompok-2/ViDlix](https://github.com/PAP-Kelompok-2/ViDlix) · [PR #50](https://github.com/PAP-Kelompok-2/ViDlix/pull/50)
+
+**◇ Other repositories with public commits**
+
+- [ZalSanDiv-PMPL/PortoHub](https://github.com/ZalSanDiv-PMPL/PortoHub)
+- [sandiv-pemweb/e-commerce-kelompok-7](https://github.com/sandiv-pemweb/e-commerce-kelompok-7)
+
+[All repositories](https://github.com/sannkz15?tab=repositories)
+
+<!-- projects:end -->
 
 ### 05 / Activity
 
