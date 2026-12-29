@@ -26,11 +26,9 @@ Hi, I'm **sannkz15**. Welcome to my little corner of GitHub.
 
 I'm exploring web development, clean interfaces, and ways to turn ideas into useful projects.
 
-| Profile at a glance | Details |
-| --- | --- |
-| Focus | Web development |
-| Interests | PHP, JavaScript, and CSS |
-| Goal | Build and improve projects consistently |
+- **✦ Focus** · Web development
+- **⌘ Interests** · PHP, JavaScript, and CSS
+- **◎ Goal** · Build and improve projects consistently
 
 ### 02 / Tech Stack
 
@@ -55,10 +53,13 @@ PHP · JavaScript · CSS
 
 ### 04 / Projects
 
-| Project | Description |
-| --- | --- |
-| [sannkz15](https://github.com/sannkz15/sannkz15) | This GitHub profile |
-| [All repositories](https://github.com/sannkz15?tab=repositories) | Browse my public projects |
+**✦ [sannkz15](https://github.com/sannkz15/sannkz15)**
+
+This GitHub profile and its theme assets.
+
+**⌗ [Explore all repositories](https://github.com/sannkz15?tab=repositories)**
+
+Browse my public projects on GitHub.
 
 ### 05 / Activity
 
