@@ -14,7 +14,7 @@
 
 `風 · Kaze`
 
-[About](#01--about) · [Tech Stack](#02--tech-stack) · [Stats](#03--github-stats) · [Projects](#04--projects) · [Activity](#05--activity)
+[About](#01--about) · [Languages & Frameworks](#02--languages-and-frameworks-i-know) · [Stats](#03--github-stats) · [Projects](#04--projects) · [Activity](#05--activity)
 
 </div>
 
@@ -27,19 +27,23 @@ Hi, I'm **sannkz15**. Welcome to my little corner of GitHub.
 I'm exploring web development, clean interfaces, and ways to turn ideas into useful projects.
 
 - **✦ Focus** · Web development
-- **⌘ Interests** · PHP, JavaScript, and CSS
+- **⌘ Interests** · PHP, CSS, JavaScript, Node.js, Python, and Laravel
 - **◎ Goal** · Build and improve projects consistently
 
-### 02 / Tech Stack
+### 02 / Languages and Frameworks I Know
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=php,js,css" alt="PHP, JavaScript, CSS" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/php/php-original.svg" width="44" height="44" alt="PHP" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" width="44" height="44" alt="CSS" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" width="44" height="44" alt="JavaScript" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodejs/nodejs-original.svg" width="44" height="44" alt="Node.js" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" width="44" height="44" alt="Python" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/laravel/laravel-original.svg" width="44" height="44" alt="Laravel" />
 
-PHP · JavaScript · CSS
+PHP · CSS · JavaScript · Node.js · Python · Laravel
 
 </div>
-
 ### 03 / GitHub Stats
 
 <div align="center">
